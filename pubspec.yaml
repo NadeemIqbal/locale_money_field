@@ -1,0 +1,36 @@
+name: locale_money_field
+description: >-
+  Locale-aware money and number input for Flutter with a precision-safe value
+  model and a significant-character caret that never jumps on mid-string edits.
+version: 0.1.0
+homepage: https://github.com/NadeemIqbal/locale_money_field
+repository: https://github.com/NadeemIqbal/locale_money_field
+issue_tracker: https://github.com/NadeemIqbal/locale_money_field/issues
+topics:
+  - money
+  - currency
+  - input
+  - formatter
+  - intl
+
+screenshots:
+  - description: "Typing across locales on iOS: live grouping, locale-aware symbols and digits."
+    path: doc/demo_ios.gif
+  - description: "Live locale-aware grouping while typing on Android."
+    path: doc/demo_android.gif
+
+environment:
+  sdk: ^3.11.5
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
